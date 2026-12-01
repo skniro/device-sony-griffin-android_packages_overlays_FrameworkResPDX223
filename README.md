@@ -1,4 +1,4 @@
-﻿# android_packages_overlays_FrameworkResPDX223
+# device-sony-griffin-android_packages_overlays_FrameworkResPDX223
 
 RRO overlay (`FrameworkRes-PDX223-Overlay`) for Product partition on `device-sony-griffin`.
 
