@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="default_wallpaper_component">com.sonymobile.wallpaper.ct/com.sonymobile.wallpaper.ct.DefaultWallpaperService</string>
+    <string name="default_wallpaper_component">com.sonymobile.wallpaper.light.j81/com.sonymobile.wallpaper.light.j81.DefaultWallpaperService</string>
 </resources>
