@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="array" name="config_ambientBrighteningThresholds" id="0x7f010000" />
+    <public type="array" name="config_ambientDarkeningThresholds" id="0x7f010001" />
+    <public type="array" name="config_nightDisplayColorTemperatureCoefficients" id="0x7f010002" />
+    <public type="array" name="config_nightDisplayColorTemperatureCoefficientsNative" id="0x7f010003" />
+    <public type="array" name="config_screenBrighteningThresholds" id="0x7f010004" />
+    <public type="array" name="config_screenDarkeningThresholds" id="0x7f010005" />
+    <public type="array" name="config_sfps_sensor_props" id="0x7f010006" />
+    <public type="bool" name="config_allowAutoBrightnessWhileDozing" id="0x7f020000" />
+    <public type="bool" name="config_dozeAlwaysOnWhenToShowDefaultLift" id="0x7f020001" />
+    <public type="dimen" name="config_brightnessUtilsGamma" id="0x7f030000" />
+    <public type="dimen" name="config_brightnessUtilsSlope" id="0x7f030001" />
+    <public type="string" name="default_wallpaper_component" id="0x7f040000" />
+    <public type="xml" name="power_profile" id="0x7f050000" />
+</resources>

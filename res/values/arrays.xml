@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer-array name="config_ambientBrighteningThresholds">
+        <item>200</item>
+    </integer-array>
+    <integer-array name="config_ambientDarkeningThresholds">
+        <item>400</item>
+    </integer-array>
+    <string-array name="config_nightDisplayColorTemperatureCoefficients">
+        <item>0.0000000000</item>
+        <item>0.0000000000</item>
+        <item>1.0000000000</item>
+        <item>0.0000000281</item>
+        <item>0.0001170904</item>
+        <item>0.0531398842</item>
+        <item>0.0000001719</item>
+        <item>-0.0006027865</item>
+        <item>0.5963358908</item>
+    </string-array>
+    <string-array name="config_nightDisplayColorTemperatureCoefficientsNative">
+        <item>0.0000000000</item>
+        <item>0.0000000000</item>
+        <item>1.0000000000</item>
+        <item>0.0000000281</item>
+        <item>0.0001170904</item>
+        <item>0.0531398842</item>
+        <item>0.0000001719</item>
+        <item>-0.0006027865</item>
+        <item>0.5963358908</item>
+    </string-array>
+    <integer-array name="config_screenBrighteningThresholds">
+        <item>0</item>
+    </integer-array>
+    <integer-array name="config_screenDarkeningThresholds">
+        <item>0</item>
+    </integer-array>
+    <integer-array name="config_sfps_sensor_props">
+        <item>0</item>
+        <item>0</item>
+        <item>1140</item>
+        <item>0</item>
+    </integer-array>
+</resources>
